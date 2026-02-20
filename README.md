@@ -4,33 +4,33 @@
 - - -
 ## 平台简介
 
-[![码云Gitee](https://gitee.com/dromara/RuoYi-Vue-Plus/badge/star.svg?theme=blue)](https://gitee.com/dromara/RuoYi-Vue-Plus)
-[![GitHub](https://img.shields.io/github/stars/dromara/RuoYi-Vue-Plus.svg?style=social&label=Stars)](https://github.com/dromara/RuoYi-Vue-Plus)
-[![Star](https://gitcode.com/dromara/RuoYi-Vue-Plus/star/badge.svg)](https://gitcode.com/dromara/RuoYi-Vue-Plus)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://gitee.com/dromara/RuoYi-Vue-Plus/blob/5.X/LICENSE)
+[![码云Gitee](https://gitee.com/ansu/ansu/badge/star.svg?theme=blue)](https://gitee.com/ansu/ansu)
+[![GitHub](https://img.shields.io/github/stars/ansu/ansu.svg?style=social&label=Stars)](https://github.com/ansu/ansu)
+[![Star](https://gitcode.com/ansu/ansu/star/badge.svg)](https://gitcode.com/ansu/ansu)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://gitee.com/ansu/ansu/blob/5.X/LICENSE)
 <br>
-[![RuoYi-Vue-Plus](https://img.shields.io/badge/RuoYi_Vue_Plus-5.5.3-success.svg)](https://gitee.com/dromara/RuoYi-Vue-Plus)
+[![ansu](https://img.shields.io/badge/RuoYi_Vue_Plus-5.5.3-success.svg)](https://gitee.com/ansu/ansu)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-blue.svg)]()
 [![JDK-17](https://img.shields.io/badge/JDK-17-green.svg)]()
 [![JDK-21](https://img.shields.io/badge/JDK-21-green.svg)]()
 
-> Dromara RuoYi-Vue-Plus 是重写 RuoYi-Vue 针对 `分布式集群与多租户` 场景全方位升级(不兼容原框架)
+> Dromara ansu 是重写 RuoYi-Vue 针对 `分布式集群与多租户` 场景全方位升级(不兼容原框架)
 
 > 项目代码、文档 均开源免费可商用 遵循开源协议在项目中保留开源协议文件即可<br>
 活到老写到老 为兴趣而开源 为学习而开源 为让大家真正可以学到技术而开源
 
-> 系统演示: [传送门](https://plus-doc.dromara.org/#/common/demo_system)
+> 系统演示: [传送门](https://plus-doc.ansu.org/#/common/demo_system)
 
-> 官方前端项目地址: [gitee](https://gitee.com/JavaLionLi/plus-ui) - [github](https://github.com/JavaLionLi/plus-ui) - [gitcode](https://gitcode.com/dromara/plus-ui)<br>
-> 成员前端项目地址: 基于vben5 [ruoyi-plus-vben5](https://gitee.com/dapppp/ruoyi-plus-vben5)<br>
-> 成员前端项目地址: 基于soybean [ruoyi-plus-soybean](https://gitee.com/xlsea/ruoyi-plus-soybean)<br>
-> 成员项目地址: 删除多租户与工作流 [RuoYi-Vue-Plus-Single](https://gitee.com/ColorDreams/RuoYi-Vue-Plus-Single)<br>
+> 官方前端项目地址: [gitee](https://gitee.com/JavaLionLi/plus-ui) - [github](https://github.com/JavaLionLi/plus-ui) - [gitcode](https://gitcode.com/ansu/plus-ui)<br>
+> 成员前端项目地址: 基于vben5 [ansu-plus-vben5](https://gitee.com/dapppp/ansu-plus-vben5)<br>
+> 成员前端项目地址: 基于soybean [ansu-plus-soybean](https://gitee.com/xlsea/ansu-plus-soybean)<br>
+> 成员项目地址: 删除多租户与工作流 [ansu-Single](https://gitee.com/ColorDreams/ansu-Single)<br>
 
-> 文档地址: [plus-doc](https://plus-doc.dromara.org) 国内加速: [plus-doc.top](https://plus-doc.top)
+> 文档地址: [plus-doc](https://plus-doc.ansu.org) 国内加速: [plus-doc.top](https://plus-doc.top)
 
 ## 赞助商
 
-MaxKey 业界领先单点登录产品 - https://gitee.com/dromara/MaxKey <br>
+MaxKey 业界领先单点登录产品 - https://gitee.com/ansu/MaxKey <br>
 CCFlow 驰聘低代码-流程-表单 - https://gitee.com/opencc/RuoYi-JFlow <br>
 数舵科技 软件定制开发APP小程序等 - https://www.shuduokeji.com/ <br>
 引迈信息 软件开发平台 - https://www.jnpfsoft.com/index.html?from=plus-doc <br>
@@ -39,7 +39,7 @@ aizuda flowlong 工作流 - https://gitee.com/aizuda/flowlong <br>
 Ruoyi-Plus-Uniapp - https://ruoyi.plus <br>
 Topiam IAM/IDaaS身份管理平台 - https://www.topiam.cn/ <br>
 
-[如何成为赞助商 加群联系作者详谈 每日PV2500-3000 IP1700-2500](https://plus-doc.dromara.org/#/common/add_group)
+[如何成为赞助商 加群联系作者详谈 每日PV2500-3000 IP1700-2500](https://plus-doc.ansu.org/#/common/add_group)
 
 # 本框架与RuoYi的功能差异
 
@@ -124,20 +124,20 @@ Topiam IAM/IDaaS身份管理平台 - https://www.topiam.cn/ <br>
 
 使用框架前请仔细阅读文档重点注意事项
 <br>
->[初始化项目 必看](https://plus-doc.dromara.org/#/ruoyi-vue-plus/quickstart/init)
->>[https://plus-doc.dromara.org/#/ruoyi-vue-plus/quickstart/init](https://plus-doc.dromara.org/#/ruoyi-vue-plus/quickstart/init)
+>[初始化项目 必看](https://plus-doc.ansu.org/#/ansu-vue-plus/quickstart/init)
+>>[https://plus-doc.ansu.org/#/ansu-vue-plus/quickstart/init](https://plus-doc.ansu.org/#/ansu-vue-plus/quickstart/init)
 >
->[专栏与视频 入门必看](https://plus-doc.dromara.org/#/common/column)
->>[https://plus-doc.dromara.org/#/common/column](https://plus-doc.dromara.org/#/common/column)
+>[专栏与视频 入门必看](https://plus-doc.ansu.org/#/common/column)
+>>[https://plus-doc.ansu.org/#/common/column](https://plus-doc.ansu.org/#/common/column)
 >
->[部署项目 必看](https://plus-doc.dromara.org/#/ruoyi-vue-plus/quickstart/deploy)
->>[https://plus-doc.dromara.org/#/ruoyi-vue-plus/quickstart/deploy](https://plus-doc.dromara.org/#/ruoyi-vue-plus/quickstart/deploy)
+>[部署项目 必看](https://plus-doc.ansu.org/#/ansu-vue-plus/quickstart/deploy)
+>>[https://plus-doc.ansu.org/#/ansu-vue-plus/quickstart/deploy](https://plus-doc.ansu.org/#/ansu-vue-plus/quickstart/deploy)
 >
->[如何加群](https://plus-doc.dromara.org/#/common/add_group)
->>[https://plus-doc.dromara.org/#/common/add_group](https://plus-doc.dromara.org/#/common/add_group)
+>[如何加群](https://plus-doc.ansu.org/#/common/add_group)
+>>[https://plus-doc.ansu.org/#/common/add_group](https://plus-doc.ansu.org/#/common/add_group)
 >
->[参考文档 Wiki](https://plus-doc.dromara.org)
->>[https://plus-doc.dromara.org](https://plus-doc.dromara.org)
+>[参考文档 Wiki](https://plus-doc.ansu.org)
+>>[https://plus-doc.ansu.org](https://plus-doc.ansu.org)
 
 ## 软件架构图
 
@@ -145,7 +145,7 @@ Topiam IAM/IDaaS身份管理平台 - https://www.topiam.cn/ <br>
 
 ## 如何参与贡献
 
-[参与贡献的方式 https://plus-doc.dromara.org/#/common/contribution](https://plus-doc.dromara.org/#/common/contribution)
+[参与贡献的方式 https://plus-doc.ansu.org/#/common/contribution](https://plus-doc.ansu.org/#/common/contribution)
 
 ## 捐献作者
 作者为兼职做开源,平时还需要工作,如果帮到了您可以请作者吃个盒饭  

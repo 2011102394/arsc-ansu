@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>arsc-ansu</artifactId>
+        <groupId>com.arsc</groupId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <modules>
+        <module>ansu-common-bom</module>
+        <module>ansu-common-social</module>
+        <module>ansu-common-core</module>
+        <module>ansu-common-doc</module>
+        <module>ansu-common-excel</module>
+        <module>ansu-common-idempotent</module>
+        <module>ansu-common-job</module>
+        <module>ansu-common-log</module>
+        <module>ansu-common-mail</module>
+        <module>ansu-common-mybatis</module>
+        <module>ansu-common-oss</module>
+        <module>ansu-common-ratelimiter</module>
+        <module>ansu-common-redis</module>
+        <module>ansu-common-satoken</module>
+        <module>ansu-common-security</module>
+        <module>ansu-common-sms</module>
+        <module>ansu-common-web</module>
+        <module>ansu-common-translation</module>
+        <module>ansu-common-sensitive</module>
+        <module>ansu-common-json</module>
+        <module>ansu-common-encrypt</module>
+        <module>ansu-common-tenant</module>
+        <module>ansu-common-websocket</module>
+        <module>ansu-common-sse</module>
+    </modules>
+
+    <artifactId>ansu-common</artifactId>
+    <packaging>pom</packaging>
+
+    <description>
+        common 通用模块
+    </description>
+
+</project>

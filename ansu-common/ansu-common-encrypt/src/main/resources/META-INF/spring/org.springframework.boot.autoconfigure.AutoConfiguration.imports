@@ -1,0 +1,3 @@
+com.arsc.common.encrypt.config.EncryptorAutoConfiguration
+com.arsc.common.encrypt.config.ApiDecryptAutoConfiguration
+

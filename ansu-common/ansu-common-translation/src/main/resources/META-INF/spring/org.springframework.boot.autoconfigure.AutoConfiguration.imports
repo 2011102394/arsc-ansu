@@ -1,0 +1,6 @@
+com.arsc.common.translation.config.TranslationConfig
+com.arsc.common.translation.core.impl.DeptNameTranslationImpl
+com.arsc.common.translation.core.impl.DictTypeTranslationImpl
+com.arsc.common.translation.core.impl.OssUrlTranslationImpl
+com.arsc.common.translation.core.impl.UserNameTranslationImpl
+com.arsc.common.translation.core.impl.NicknameTranslationImpl

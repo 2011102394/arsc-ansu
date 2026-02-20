@@ -98,9 +98,9 @@ services:
     privileged: true
     network_mode: "host"
 
-  ruoyi-server1:
-    image: ruoyi/ruoyi-server:5.5.3
-    container_name: ruoyi-server1
+  ansu-server1:
+    image: ruoyi/ansu-server:5.5.3
+    container_name: ansu-server1
     environment:
       # 时区上海
       TZ: Asia/Shanghai
@@ -114,9 +114,9 @@ services:
     privileged: true
     network_mode: "host"
 
-  ruoyi-server2:
-    image: ruoyi/ruoyi-server:5.5.3
-    container_name: ruoyi-server2
+  ansu-server2:
+    image: ruoyi/ansu-server:5.5.3
+    container_name: ansu-server2
     environment:
       # 时区上海
       TZ: Asia/Shanghai
@@ -130,9 +130,9 @@ services:
     privileged: true
     network_mode: "host"
 
-  ruoyi-monitor-admin:
-    image: ruoyi/ruoyi-monitor-admin:5.5.3
-    container_name: ruoyi-monitor-admin
+  ansu-monitor-admin:
+    image: ruoyi/ansu-monitor-admin:5.5.3
+    container_name: ansu-monitor-admin
     environment:
       # 时区上海
       TZ: Asia/Shanghai
@@ -142,9 +142,9 @@ services:
     privileged: true
     network_mode: "host"
 
-  ruoyi-snailjob-server:
-    image: ruoyi/ruoyi-snailjob-server:5.5.3
-    container_name: ruoyi-snailjob-server
+  ansu-snailjob-server:
+    image: ruoyi/ansu-snailjob-server:5.5.3
+    container_name: ansu-snailjob-server
     environment:
       # 时区上海
       TZ: Asia/Shanghai

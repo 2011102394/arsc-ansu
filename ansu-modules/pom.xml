@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>arsc-ansu</artifactId>
+        <groupId>com.arsc</groupId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <modules>
+        <module>ansu-demo</module>
+        <module>ansu-generator</module>
+        <module>ansu-job</module>
+        <module>ansu-system</module>
+        <module>ansu-workflow</module>
+    </modules>
+
+    <artifactId>ansu-modules</artifactId>
+    <packaging>pom</packaging>
+
+    <description>
+        ansu-modules 业务模块
+    </description>
+
+</project>

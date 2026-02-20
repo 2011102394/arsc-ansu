@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>com.arsc</groupId>
+        <artifactId>ansu-modules</artifactId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>ansu-demo</artifactId>
+
+    <description>
+        demo模块
+    </description>
+
+    <dependencies>
+
+        <!-- 通用工具-->
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-core</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-doc</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-sms</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-mail</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-redis</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-idempotent</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-mybatis</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-log</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-excel</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-security</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-web</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-ratelimiter</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-translation</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-sensitive</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-encrypt</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-tenant</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.arsc</groupId>
+            <artifactId>ansu-common-websocket</artifactId>
+        </dependency>
+
+    </dependencies>
+
+</project>

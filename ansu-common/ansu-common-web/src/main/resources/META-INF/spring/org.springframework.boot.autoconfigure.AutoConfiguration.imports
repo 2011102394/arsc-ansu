@@ -1,0 +1,5 @@
+com.arsc.common.web.config.CaptchaConfig
+com.arsc.common.web.config.FilterConfig
+com.arsc.common.web.config.I18nConfig
+com.arsc.common.web.config.ResourcesConfig
+com.arsc.common.web.config.UndertowConfig
